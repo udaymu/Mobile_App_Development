@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Touch Macro</string>
+    <string name="accessibility_service_description">Records taps in other apps and replays them at the same screen positions. Required for macro recording and playback.</string>
+    <string name="overlay_notification_title">Touch Macro active</string>
+    <string name="overlay_notification_text">Floating controls are shown over other apps.</string>
+    <string name="permission_overlay_title">Display over other apps</string>
+    <string name="permission_overlay_desc">Allows the record / pause / stop / replay control bar to float on top of other apps.</string>
+    <string name="permission_accessibility_title">Accessibility service</string>
+    <string name="permission_accessibility_desc">Required to replay touches at recorded screen coordinates on other apps.</string>
+    <string name="permission_overlay_manual">If Touch Macro is not listed: open App info, then enable \"Display over other apps\" or \"Appear on top\" for Touch Macro.</string>
+    <string name="btn_grant">Grant</string>
+    <string name="btn_start_overlay">Start floating controls</string>
+    <string name="btn_stop_overlay">Stop floating controls</string>
+    <string name="status_ready">Ready — start the floating controls, open any app, then tap Record.</string>
+    <string name="status_need_permissions">Grant both permissions below before starting.</string>
+    <string name="status_overlay_running">Floating controls are active.</string>
+    <string name="record">Record</string>
+    <string name="pause">Pause</string>
+    <string name="stop">Stop</string>
+    <string name="replay">Replay</string>
+    <string name="steps_recorded">%1$d steps recorded</string>
+    <string name="state_idle">Idle</string>
+    <string name="state_recording">Recording</string>
+    <string name="state_paused">Paused</string>
+    <string name="state_replaying">Replaying</string>
+    <string name="toast_accessibility_required">Enable the Touch Macro accessibility service first.</string>
+    <string name="toast_recording_started">Recording — use the app below normally. Each button tap is saved.</string>
+    <string name="toast_no_steps">No steps recorded yet. Tap Record, tap the screen, then Stop.</string>
+    <string name="toast_replay_started">Replaying %1$d steps…</string>
+    <string name="toast_replay_done">Replay finished.</string>
+    <string name="toast_saved_steps">Saved %1$d steps.</string>
+</resources>
