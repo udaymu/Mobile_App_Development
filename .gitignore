@@ -14,8 +14,9 @@
 .cxx
 local.properties
 
-# Built installable files
+# Built installable files (allow release APK at repo root)
 *.apk
+!TouchMacro.apk
 *.aab
 
 # Local debug logs
